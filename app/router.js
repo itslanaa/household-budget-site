@@ -71,9 +71,7 @@ function rumahkuRenderDashboard() {
     "</div>" + alertHtml +
     '<section class="panel"><h2>Pengeluaran per kategori — ke mana uang pergi</h2><div class="chart-split"><div>' +
     rumahkuCategoryBars(budget.rows) +
-    '<p class="small">Belanja &amp; makan paling besar: ' + rumahkuFormatRupiah(budget.rows[0].used) + " (" +
-    Math.round(budget.rows[0].used / totals.spent * 100) + "% dari pengeluaran). " +
-    "Sejalan dengan BPS Susenas Maret 2026: makanan 49,8% dari pengeluaran per kapita.</p></div>" +
+    '<p class="small">Belanja &amp; makan ' + Math.round(budget.rows[0].used / totals.spent * 100) + "% dari pengeluaran — sejalan dengan BPS Susenas Maret 2026 (makanan 49,8%).</p></div>" +
     "<div>" + rumahkuDonut(budget.rows, totals.spent) +
     '<p class="small" style="text-align:center">Lingkaran di tengah: kategori terbesar bulan ini.<br><a href="#/laporan">Lihat laporan lengkap</a></p></div></div></section>' +
     '<div class="grid-2-even"><section class="panel"><h2>Transaksi terakhir</h2><table><thead><tr><th>Tanggal</th><th>Transaksi</th><th class="hide-phone">Kategori</th><th class="num">Jumlah</th></tr></thead><tbody>' +

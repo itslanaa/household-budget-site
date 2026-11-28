@@ -62,7 +62,7 @@ strong { color: #122019; }
 .grid-2-even { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 18px; }
 .panel {
   background: #fff; border: 1px solid #e7ddc8; border-radius: 14px;
-  padding: 18px 20px; box-shadow: 0 1px 3px rgba(30, 42, 38, 0.07);
+  padding: 12px 20px; box-shadow: 0 1px 3px rgba(30, 42, 38, 0.07);
   margin-bottom: 18px; overflow-x: auto;
 }
 .chart-split { display: grid; grid-template-columns: 1.65fr 1fr; gap: 20px; align-items: start; }
@@ -78,7 +78,7 @@ strong { color: #122019; }
 .bar-fill { height: 100%; border-radius: 999px; }
 .bar-over { background: #c4552d !important; }
 
-.cat-bars { display: flex; flex-direction: column; gap: 9px; }
+.cat-bars { display: flex; flex-direction: column; gap: 5px; }
 .cat-row { display: grid; grid-template-columns: 14px 150px 1fr 118px; align-items: center; gap: 10px; }
 .cat-dot { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
 .cat-name { font-weight: 600; font-size: 14px; }
